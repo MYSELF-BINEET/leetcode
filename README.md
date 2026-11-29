@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/MYSELF-BINEET/leetcode/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/MYSELF-BINEET/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/MYSELF-BINEET/leetcode/tree/master/0152-maximum-product-subarray) |
+| [0485-max-consecutive-ones](https://github.com/MYSELF-BINEET/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/MYSELF-BINEET/leetcode/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/MYSELF-BINEET/leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Search

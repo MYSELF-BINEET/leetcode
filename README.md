@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/MYSELF-BINEET/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/MYSELF-BINEET/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/MYSELF-BINEET/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/MYSELF-BINEET/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/MYSELF-BINEET/leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/MYSELF-BINEET/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/MYSELF-BINEET/leetcode/tree/master/0493-reverse-pairs) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/MYSELF-BINEET/leetcode/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/MYSELF-BINEET/leetcode/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/MYSELF-BINEET/leetcode/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/MYSELF-BINEET/leetcode/tree/master/0704-binary-search) |
 ## Divide and Conquer
@@ -60,10 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/MYSELF-BINEET/leetcode/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/MYSELF-BINEET/leetcode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/MYSELF-BINEET/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0268-missing-number](https://github.com/MYSELF-BINEET/leetcode/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/MYSELF-BINEET/leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Union-Find
 |  |
@@ -77,4 +81,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/MYSELF-BINEET/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/MYSELF-BINEET/leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/MYSELF-BINEET/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->

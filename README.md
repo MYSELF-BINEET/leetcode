@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/MYSELF-BINEET/leetcode/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/MYSELF-BINEET/leetcode/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/MYSELF-BINEET/leetcode/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/MYSELF-BINEET/leetcode/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/MYSELF-BINEET/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/MYSELF-BINEET/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/MYSELF-BINEET/leetcode/tree/master/0169-majority-element) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/MYSELF-BINEET/leetcode/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/MYSELF-BINEET/leetcode/tree/master/0152-maximum-product-subarray) |
 ## Two Pointers
 |  |
